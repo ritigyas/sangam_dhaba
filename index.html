@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#351b17">
-  <meta name="description" content="स्वाद संगम ढाबा, पीरो, भोजपुर। देसी थाली, बिरयानी, चाउमीन और परिवार व दोस्तों के साथ जश्न मनाने की जगह। मेनू देखें।">
+  <meta name="description" content="स्वाद संगम ढाबा, पीरो, भोजपुर। परिवार के लिए एसी वाला प्राइवेट केबिन, दोस्तों के साथ जश्न के लिए पार्टी हॉल और देसी थाली से बिरयानी तक का मेनू।">
   <title>स्वाद संगम ढाबा | पीरो, भोजपुर</title>
   <link rel="icon" href="assets/logo.png">
   <link rel="stylesheet" href="styles.css">
@@ -16,6 +16,7 @@
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
     <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
     <symbol id="plate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="4"/><path d="M2 4v16M22 4v16"/></symbol>
+    <symbol id="cabin-icon" viewBox="0 0 24 24"><path d="M3 21h18M5 21V3h14v18M8 21V6h8v15m-3-8h.5"/></symbol>
     <symbol id="snow" viewBox="0 0 24 24"><path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 4l3 3 3-3m-6 16 3-3 3 3M4 10l4-1-1-4m13 9-4 1 1 4M4 14l4 1-1 4m13-9-4-1 1-4"/></symbol>
     <symbol id="party-icon" viewBox="0 0 24 24"><path d="m3 21 4-13 9 9-13 4Zm7-11 3-5m2 9 5-3m-4-4 2-2m1 12h2M8 4V2m12 1v2m-1-1h2"/></symbol>
     <symbol id="camera" viewBox="0 0 24 24"><path d="M2 5h19v8H2zM6 13v3h9v-3m-4 3v2a3 3 0 0 1-3 3H3m0-3v5M18 5v8m-12-3h2"/></symbol>
@@ -33,6 +34,7 @@
       <nav class="navigation" aria-label="मुख्य नेविगेशन">
         <a href="#home">होम</a>
         <a href="#menu">मेनू</a>
+        <a href="#cabin">प्राइवेट केबिन</a>
         <a href="#party">पार्टी हॉल</a>
         <a href="#visit">पता</a>
       </nav>
@@ -47,15 +49,15 @@
           <p class="eyebrow"><svg class="icon"><use href="#pin"/></svg> पीरो, भोजपुर • फ़ैमिली रेस्टोरेंट</p>
           <h1 id="hero-title">स्वाद संगम <span>ढाबा</span></h1>
           <p class="slogan">घर का अंदाज़, माँ की रसोई<br>हम परोसेंगे दिल से।</p>
-          <p class="hero-description">परिवार के साथ खाना हो या दोस्तों के संग गपशप,<br class="wide-break"> यहाँ बच्चों से लेकर बड़ों तक, सबका स्वागत है।</p>
+          <p class="hero-description">परिवार के साथ सुकून से खाना खाइए या दोस्तों के संग गपशप कीजिए। बच्चों से लेकर बड़ों तक, सबका स्वागत है।</p>
           <div class="actions">
             <a class="button button-gold" href="#menu">मेनू देखें <svg class="icon"><use href="#arrow"/></svg></a>
-            <a class="button button-outline" href="#visit"><svg class="icon"><use href="#pin"/></svg> पता देखें</a>
+            <a class="button button-outline" href="#cabin"><svg class="icon"><use href="#cabin-icon"/></svg> प्राइवेट केबिन देखें</a>
           </div>
         </div>
         <figure class="hero-visual">
-          <img src="assets/dhaba.webp" width="1400" height="919" fetchpriority="high" alt="पीरो में स्वाद संगम ढाबे का सामने से नज़ारा">
-          <figcaption>अपनों के साथ बैठिए, मिलकर स्वाद लीजिए।</figcaption>
+          <img src="assets/dhaba.webp" width="1400" height="913" fetchpriority="high" alt="पीरो में स्वाद संगम ढाबे का सामने से नज़ारा">
+          <figcaption><a href="#visit"><svg class="icon"><use href="#pin"/></svg> ढाबे का पता और रास्ता देखें</a></figcaption>
         </figure>
       </div>
     </section>
@@ -70,6 +72,18 @@
         <li><svg class="icon"><use href="#no-alcohol"/></svg> शराब पीना मना है</li>
       </ul>
     </div>
+
+    <section class="cabin-section" id="cabin" aria-labelledby="cabin-title">
+      <div class="wrap section cabin-layout">
+        <img class="cabin-photo" src="assets/cabin.webp" width="1280" height="853" loading="lazy" alt="प्राइवेट केबिन में खाने की मेज़, दोनों ओर सोफ़े और एसी">
+        <div class="cabin-copy">
+          <p class="eyebrow"><svg class="icon"><use href="#cabin-icon"/></svg> प्राइवेट फैमिली केबिन</p>
+          <h2 id="cabin-title">परिवार के लिए <br>अपना अलग केबिन</h2>
+          <p>बच्चों और बड़ों के साथ एक ही मेज़ पर बैठिए। एसी वाले प्राइवेट केबिन में आराम से बातें कीजिए और साथ मिलकर खाना खाइए।</p>
+          <a class="button button-dark" href="tel:+917485093755"><svg class="icon"><use href="#phone"/></svg> केबिन बुक करने के लिए कॉल करें</a>
+        </div>
+      </div>
+    </section>
 
     <section class="section wrap" id="menu" aria-labelledby="menu-title">
       <div class="section-heading">
@@ -252,15 +266,21 @@
     <section class="party-section" id="party" aria-labelledby="party-title">
       <div class="wrap section party-layout">
         <div class="party-photos">
-          <img src="assets/dining.webp" width="562" height="1000" loading="lazy" alt="ढाबे के भीतर परिवार के लिए बैठने की जगह">
-          <img src="assets/hall.webp" width="562" height="1000" loading="lazy" alt="ढाबे की मेज़ें और सजावट">
+          <figure>
+            <img src="assets/dining.webp" width="820" height="928" loading="lazy" alt="ढाबे में सोफ़े और खाने की मेज़ें">
+            <figcaption>बैठने की जगह</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/selfie.webp" width="820" height="897" loading="lazy" alt="फूलों और रोशनी से सजा सेल्फ़ी ज़ोन">
+            <figcaption>सेल्फ़ी ज़ोन</figcaption>
+          </figure>
         </div>
         <div class="party-copy">
           <p class="eyebrow"><svg class="icon"><use href="#party-icon"/></svg> पार्टी हॉल</p>
           <h2 id="party-title">अपनों के साथ जश्न मनाएँ</h2>
-          <p>जन्मदिन, शादी की सालगिरह, सगाई, किटी पार्टी या मीटिंग के लिए हॉल की जानकारी फ़ोन पर लें।</p>
+          <p>जन्मदिन, शादी की सालगिरह, सगाई या किटी पार्टी के लिए हॉल बुक करें। दोस्तों के साथ सेल्फ़ी ज़ोन में तस्वीरें भी खिंचवाएँ।</p>
           <ul class="amenities" aria-label="हॉल की सुविधाएँ">
-            <li>वाई-फ़ाई</li><li>सेल्फ़ी ज़ोन</li><li>शौचालय</li>
+            <li>मीटिंग हॉल</li><li>वाई-फ़ाई</li><li>शौचालय</li>
           </ul>
           <a class="button button-gold" href="tel:+917485093755"><svg class="icon"><use href="#phone"/></svg> बुकिंग के लिए कॉल करें</a>
         </div>
@@ -278,7 +298,7 @@
           <a class="button button-light" href="tel:+917485093755"><svg class="icon"><use href="#phone"/></svg> कॉल करें</a>
         </div>
       </div>
-      <img class="visit-photo" src="assets/entrance.webp" width="904" height="572" loading="lazy" alt="स्वाद संगम ढाबे का प्रवेश द्वार">
+      <img class="visit-photo" src="assets/entrance.webp" width="1035" height="630" loading="lazy" alt="स्वाद संगम ढाबे का प्रवेश द्वार">
     </section>
   </main>
 
