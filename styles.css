@@ -80,7 +80,7 @@ h1 span { color: var(--gold); }
 .hero .button-gold { font-size: 1.1rem; min-height: 54px; }
 .hero-visual { min-width: 0; padding: 9px; border: 1px solid #c88751; border-radius: 20px; background: #2b16134d; box-shadow: 0 18px 40px #1a080637; }
 .hero-visual img { width: 100%; height: auto; border-radius: 12px; }
-.hero-visual figcaption { text-align: center; color: #ffda9e; font-size: 1.08rem; font-weight: 700; }
+.hero-visual figcaption { display: flex; justify-content: center; flex-wrap: wrap; gap: 0 22px; color: #ffda9e; font-size: 1.08rem; font-weight: 700; }
 .hero-visual a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding-top: 5px; }
 .hero a:focus-visible { outline-color: var(--gold); }
 
@@ -115,12 +115,19 @@ details[open] summary .icon { transform: rotate(180deg); }
 .menu-content li { padding-block: 4px; }
 .menu-content li::marker { color: #bd763b; }
 
+.google-section { background: #f9e8ce; border-block: 1px solid var(--border); }
+.google-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 30px; padding-block: 42px; }
+.google-layout h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin: 0; }
+.google-layout p { margin: 10px 0 18px; color: var(--muted); }
+.google-search label { display: block; font-weight: 750; margin-bottom: 8px; }
+.google-search div { display: flex; gap: 8px; }
+.google-search input { flex: 1; min-width: 0; font: inherit; padding: 10px 12px; border: 1px solid #ba8c73; border-radius: 9px; background: #fffcf5; color: var(--ink); }
+.google-search button { cursor: pointer; font-family: inherit; font-size: 1rem; }
 .visit-layout {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: clamp(26px, 6vw, 76px);
   align-items: center;
-  border-top: 1px solid var(--border);
 }
 
 .rooms-intro { min-height: 0; }
@@ -207,7 +214,9 @@ address { font-style: normal; margin-top: 15px; font-size: 1.08rem; }
   .features li { flex-direction: column; gap: 3px; min-height: 80px; font-size: .85rem; padding: 8px 5px; }
   .features .icon { font-size: 1.14rem; }
   .section-heading { margin-bottom: 17px; }
-  .dish-grid, .menu-content, .room-grid, .visit-layout { grid-template-columns: 1fr; }
+  .dish-grid, .menu-content, .room-grid, .visit-layout, .google-layout { grid-template-columns: 1fr; }
+  .google-search button { padding-inline: 12px; }
+  .hero-visual figcaption { column-gap: 14px; }
   .room-links .wrap { gap: 12px; justify-content: space-between; font-size: .92rem; }
   .room-links a { padding-block: 14px; }
   .room-card img { aspect-ratio: 1.6; }
